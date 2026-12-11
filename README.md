@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=200&section=header&text=이민균%20·%20LeeMinKyun&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=특허명세사%20·%20Patent%20Specification%20Drafter&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="이민균 배너"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=200&section=header&text=%EC%9D%B4%EB%AF%BC%EA%B7%A0%20%C2%B7%20LeeMinKyun&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=%ED%8A%B9%ED%97%88%EB%AA%85%EC%84%B8%EC%82%AC%20%C2%B7%20Patent%20Specification%20Drafter&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="이민균 배너"/>
 
 <a href="https://github.com/lmg6983-dotcom">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=560&lines=특허+명세서를+씁니다+✍️;반복되는+실무는+코드로+줄입니다+⚙️;명세서+변환·도면+정리·메모+도구+제작+🛠️" alt="타이핑 소개"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=560&lines=%ED%8A%B9%ED%97%88+%EB%AA%85%EC%84%B8%EC%84%9C%EB%A5%BC+%EC%94%81%EB%8B%88%EB%8B%A4+%E2%9C%8D%EF%B8%8F;%EB%B0%98%EB%B3%B5%EB%90%98%EB%8A%94+%EC%8B%A4%EB%AC%B4%EB%8A%94+%EC%BD%94%EB%93%9C%EB%A1%9C+%EC%A4%84%EC%9E%85%EB%8B%88%EB%8B%A4+%E2%9A%99%EF%B8%8F;%EB%AA%85%EC%84%B8%EC%84%9C+%EB%B3%80%ED%99%98%C2%B7%EB%8F%84%EB%A9%B4+%EC%A0%95%EB%A6%AC%C2%B7%EB%A9%94%EB%AA%A8+%EB%8F%84%EA%B5%AC+%EC%A0%9C%EC%9E%91+%F0%9F%9B%A0%EF%B8%8F" alt="타이핑 소개"/>
 </a>
 
 <br/>
@@ -63,7 +63,6 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lmg6983-dotcom&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub 통계"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lmg6983-dotcom&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="많이 쓴 언어"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lmg6983-dotcom&theme=github-compact&hide_border=true&area=true" width="100%" alt="기여 그래프"/>
 
 </div>
 
